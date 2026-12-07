@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#cabeçalho {
+    display: flex;
+    width: 100%;
+    background-color: #102A43;
+    height: 80px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h1 {
+    display: flex;
+    font-size: 20px;
+}
+
+.links :hover {
+    color: white;
+    list-style-type: none;
+    background-color: #F5A623;
+}
+
+.links {
+    flex-direction: column;
+    display: flex;
+    list-style: none;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    gap: 24px;
+    padding: 10px;
+}
