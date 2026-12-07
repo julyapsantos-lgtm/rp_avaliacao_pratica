@@ -14,23 +14,25 @@
 }
 
 h1 {
+    color: white;
     display: flex;
-    font-size: 20px;
+    font-size: 40px;
 }
 
 .links :hover {
-    color: white;
     list-style-type: none;
     background-color: #F5A623;
+    text-decoration: none;
 }
 
 .links {
-    flex-direction: column;
     display: flex;
+    color: white;
+    flex-direction: column;
     list-style: none;
-    text-decoration: none;
     justify-content: center;
     align-items: center;
     font-size: 14px;
     gap: 24px;
 }
+
