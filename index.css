@@ -46,7 +46,10 @@ h1 {
     height: 350px;
     font-size: 14px;
     font-weight: bold;
-    padding: 40px;
+    gap: 50px;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
 }
 
 .titulo-principal {
@@ -56,6 +59,14 @@ h1 {
     font-size: 40px;
     max-width: 750px;
     flex-direction: column;
-    padding: 30px;
+}
+
+.texto {
+    display: flex;
+    color: #E2E8F0;
+    font-size: 16px;
+    max-width: 700px;
+    gap: 20px;
+
 }
 
