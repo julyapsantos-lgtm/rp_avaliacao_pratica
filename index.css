@@ -46,7 +46,7 @@ h1 {
     height: 350px;
     font-size: 14px;
     font-weight: bold;
-    gap: 30px;
+    gap: 20px;
     justify-content: center;
     flex-direction: column;
     padding: 20px;
@@ -85,4 +85,23 @@ p {
     justify-content: center;
     flex-direction: column;
 }
+
+button {
+    display: flex;
+    background-color:  #F5A623;
+    color: #102A43;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 3px;
+    border-radius: 6px;
+    border: 10px;
+    width: 100px;
+}
+
+button :hover {
+    display: flex;
+    background-color:  #E09612;
+}
+
+
 
