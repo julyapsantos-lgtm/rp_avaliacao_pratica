@@ -18,6 +18,7 @@ h1 {
     display: flex;
     font-size: 40px;
     margin: 50px;
+    font-weight: bold;
 }
 
 .links :hover {
@@ -44,6 +45,17 @@ h1 {
     color: #F5A623;
     height: 350px;
     font-size: 14px;
+    font-weight: bold;
     padding: 40px;
+}
+
+.titulo-principal {
+    display: flex;
+    color: white;
+    font-weight: bold;
+    font-size: 40px;
+    max-width: 750px;
+    flex-direction: column;
+    padding: 30px;
 }
 
