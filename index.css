@@ -39,11 +39,15 @@ h1 {
     margin: 70px;
 }
 
+.links a {
+    color: #E2E8F0;
+}
+
 #destaque {
     display: flex;
     background-color: #163A5F;
     color: #F5A623;
-    height: 350px;
+    height: 400px;
     font-size: 14px;
     font-weight: bold;
     gap: 20px;
@@ -102,6 +106,67 @@ button :hover {
     display: flex;
     background-color:  #E09612;
 }
+
+#programacao {
+    display: flex;
+    background-color: #F4F6F9;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+
+#programacao h2 {
+    font-size: 30px;
+    color:  #102A43;
+}
+
+#programacao p {
+    font-size: 15px;
+    color: #475569;
+}
+
+#cards {
+    display: flex;
+    background-color: white;
+   align-items: center;
+   
+}
+
+.card-1 {
+    display: flex;
+     width: 340px;
+    height: 220px;
+    border: 1px solid #DCE3EA;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 20px;
+}
+
+#cards h3 {
+    color:  #D97706;
+}
+
+.card-2 {
+    display: flex;
+     width: 340px;
+    height: 220px;
+    border: 1px solid #DCE3EA;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 20px;
+}
+
+.card-3 {
+    display: flex;
+     width: 340px;
+    height: 220px;
+    border: 1px solid #DCE3EA;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 20px;
+}
+
+
 
 
 
